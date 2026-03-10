@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>萌宠美容 - 专业宠物美容服务</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text">萌宠美容</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#services">服务项目</a></li>
+                <li><a href="#about">关于我们</a></li>
+                <li><a href="#testimonials">客户评价</a></li>
+                <li><a href="#contact">联系方式</a></li>
+            </ul>
+            <button class="reservation-btn" onclick="openReservationModal()">
+                📅 立即预约
+            </button>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>给您的毛孩子<br>最贴心的美容呵护</h1>
+            <p>专业宠物美容团队，用心呵护每一位毛孩子</p>
+            <button class="cta-btn" onclick="openReservationModal()">
+                🐕 立即预约体验
+            </button>
+        </div>
+        <div class="hero-image">
+            <div class="pet-emoji">🐶</div>
+        </div>
+    </section>
+
+    <!-- 服务项目 -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">服务项目</h2>
+            <p class="section-subtitle">专业呵护，让您的宠物焕发光彩</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🛁</div>
+                    <h3>专业洗澡</h3>
+                    <p>使用温和宠物专用洗护产品，彻底清洁毛发和皮肤</p>
+                    <span class="price">¥99起</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✂️</div>
+                    <h3>造型剪毛</h3>
+                    <p>专业造型师根据宠物特点设计个性化发型</p>
+                    <span class="price">¥159起</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💅</div>
+                    <h3>指甲修剪</h3>
+                    <p>安全修剪指甲，避免宠物受伤</p>
+                    <span class="price">¥39起</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👂</div>
+                    <h3>耳道清洁</h3>
+                    <p>专业清洁耳道，预防耳部疾病</p>
+                    <span class="price">¥49起</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🦷</div>
+                    <h3>牙齿护理</h3>
+                    <p>专业牙齿清洁，保持口腔健康</p>
+                    <span class="price">¥79起</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌸</div>
+                    <h3>香氛护理</h3>
+                    <p>天然香氛护理，让宠物持久留香</p>
+                    <span class="price">¥59起</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">关于我们</h2>
+                    <p>萌宠美容成立于2015年，专注于为宠物提供专业、贴心的美容服务。</p>
+                    <p>我们的团队由经验丰富的宠物美容师组成，每一位美容师都经过专业培训，对宠物充满爱心和耐心。</p>
+                    <p>我们使用的所有产品都是宠物专用的安全产品，确保每一位毛孩子都能得到最温柔的呵护。</p>
+                    <div class="features">
+                        <div class="feature">
+                            <span class="feature-icon">✅</span>
+                            <span>专业认证美容师</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✅</span>
+                            <span>宠物专用安全产品</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✅</span>
+                            <span>温馨舒适的环境</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-emoji">🐱</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户评价 -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">客户评价</h2>
+            <p class="section-subtitle">听听其他宠物主人怎么说</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"我家狗狗每次来这里洗澡都特别开心，美容师非常有耐心，环境也很干净！"</p>
+                    <div class="customer">
+                        <span class="customer-avatar">🐕</span>
+                        <span class="customer-name">小明的金毛</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"猫咪很怕生，但这里的美容师真的很温柔，剪完指甲一点都不抗拒！"</p>
+                    <div class="customer">
+                        <span class="customer-avatar">🐈</span>
+                        <span class="customer-name">小花的布偶猫</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"服务态度非常好，价格也很合理，强烈推荐！"</p>
+                    <div class="customer">
+                        <span class="customer-avatar">🐩</span>
+                        <span class="customer-name">大伟的贵宾</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式/预约 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">预约服务</h2>
+            <p class="section-subtitle">立即预约，给您的宠物最专业的呵护</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>联系我们</h3>
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <span>北京市朝阳区宠物街123号</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <span>010-12345678</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">⏰</span>
+                        <span>周一至周日 9:00-20:00</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">💌</span>
+                        <span>service@pengchong.com</span>
+                    </div>
+                </div>
+                <div class="reservation-form">
+                    <h3>快速预约</h3>
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <label for="name">您的姓名</label>
+                            <input type="text" id="name" name="name" required placeholder="请输入您的姓名">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">联系电话</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="请输入您的电话">
+                        </div>
+                        <div class="form-group">
+                            <label for="pet-type">宠物类型</label>
+                            <select id="pet-type" name="pet-type" required>
+                                <option value="">请选择宠物类型</option>
+                                <option value="dog">狗狗</option>
+                                <option value="cat">猫咪</option>
+                                <option value="other">其他</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">选择服务</label>
+                            <select id="service" name="service" required>
+                                <option value="">请选择服务项目</option>
+                                <option value="bath">专业洗澡</option>
+                                <option value="haircut">造型剪毛</option>
+                                <option value="nails">指甲修剪</option>
+                                <option value="ears">耳道清洁</option>
+                                <option value="teeth">牙齿护理</option>
+                                <option value="fragrance">香氛护理</option>
+                                <option value="combo">套餐服务</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">预约日期</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">预约时间</label>
+                            <select id="time" name="time" required>
+                                <option value="">请选择时间</option>
+                                <option value="9:00">9:00</option>
+                                <option value="10:00">10:00</option>
+                                <option value="11:00">11:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                                <option value="18:00">18:00</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            📅 确认预约
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>🐾 萌宠美容</h4>
+                    <p>专业宠物美容服务，用心呵护每一位毛孩子</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#home">首页</a></li>
+                        <li><a href="#services">服务项目</a></li>
+                        <li><a href="#about">关于我们</a></li>
+                        <li><a href="#contact">联系方式</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <p>📍 北京市朝阳区宠物街123号</p>
+                    <p>📞 010-12345678</p>
+                    <p>⏰ 周一至周日 9:00-20:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 萌宠美容. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 预约模态框 -->
+    <div id="reservationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeReservationModal()">&times;</span>
+            <h3>📅 快速预约</h3>
+            <p>填写以下信息，我们将尽快与您联系确认预约</p>
+            <form id="modalReservationForm">
+                <div class="form-group">
+                    <input type="text" id="modalName" name="name" required placeholder="您的姓名">
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="modalPhone" name="phone" required placeholder="联系电话">
+                </div>
+                <div class="form-group">
+                    <select id="modalPetType" name="pet-type" required>
+                        <option value="">选择宠物类型</option>
+                        <option value="dog">🐕 狗狗</option>
+                        <option value="cat">🐈 猫咪</option>
+                        <option value="other">🐾 其他</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">
+                    📅 提交预约
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
